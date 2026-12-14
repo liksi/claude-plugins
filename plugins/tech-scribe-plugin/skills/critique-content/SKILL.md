@@ -59,12 +59,12 @@ Ne signaler que les occurrences réelles présentes dans le texte, pas une liste
 Estimer le nombre de mots et le temps de lecture : environ 230 mots/min en lecture silencieuse d'un texte informatif (Brysbaert 2019, méta-analyse). Hugo applique 212 mots/min par défaut.
 
 Comparer aux fourchettes du guide de rédaction du blog Liksi :
-- Article technique : 2000-3000 mots (9-13 min), minimum 1500, au-delà de 3000 seulement si le sujet est complexe
-- Retour de conférence : 1500-2000 mots (6-9 min), minimum 1000
-- Culture d'entreprise : 1000-1500 mots (4-6,5 min), minimum 800
+- Article technique : 1500-3000+ mots (6,5-13+ min)
+- Retour de conférence : 1000-2000 mots (4,5-9 min)
+- Culture d'entreprise : 800-1500 mots (3,5-6,5 min)
 
 - Au-dessus de la fourchette : risque d'abandon avant la conclusion, d'autant que la lecture d'un article technique est rarement linéaire (retours sur le code). Recommander de scinder en série ou de resserrer autour de l'idée centrale.
-- En dessous du minimum : vérifier que le sujet n'est pas traité en surface.
+- En dessous de la fourchette : vérifier que le sujet n'est pas traité en surface.
 
 Ces seuils viennent du guide de rédaction, pas de statistiques d'audience. Ne pas les présenter comme des mesures.
 

@@ -32,7 +32,7 @@ Structure à respecter (inspirée de l'exemple de référence) :
 
 **Règles strictes :**
 - Pas de liste à puces
-- Pas d'intro du type "Ravi de partager", "Super article", "On a exploré"
+- Le post s'ouvre directement sur le hook, sans formule d'introduction
 - Pas d'emoji sauf 1 en accroche si pertinent (⚡️, 🔍, etc.) et la flèche ➡️ pour le lien
 - Le hook doit nommer la techno ou le résultat précis, pas une généralité
 - Hashtags : 3 à 5, basés sur les tags de l'article + `#Liksi`
@@ -43,7 +43,7 @@ Structure à respecter (inspirée de l'exemple de référence) :
 - Direct, pas enthousiaste de façon artificielle
 - L'auteur parle en son nom, à la première personne ou "on" (collectif Liksi)
 - Ce qui compte : ce que le lecteur va apprendre ou retenir, pas ce que l'article "couvre"
-- Éviter les verbes creux : explorer, aborder, plonger, partager
+- Dire ce qui a été fait ou appris avec des verbes précis
 
 ## Exemple de référence
 
