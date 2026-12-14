@@ -12,14 +12,6 @@
       "source": "./plugins/tech-scribe-plugin"
     },
     {
-      "name": "playwright-mcp",
-      "source": "./plugins/playwright-mcp"
-    },
-    {
-      "name": "a11y-mcp",
-      "source": "./plugins/a11y-mcp"
-    },
-    {
       "name": "java-dev-plugin",
       "source": "./plugins/java-dev-plugin"
     },
